@@ -1,0 +1,10 @@
+sources:
+  - name: shop_details
+    description: "This is the source for Replica of my main d oracle or mysql using our app."
+    database: "raw"
+    schema: "JAFFLE_SHOP"
+    tables:
+      - name: customers
+        description: "This is the source for customers table."
+      - name: orders
+        description: "This is the source for orders table."
